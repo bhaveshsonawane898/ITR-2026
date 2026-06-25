@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <style>
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: rgb(185, 215, 202);
+            border-radius: 10px;
+            border: 1px solid pink;
+        
+            
+        }
+
+        .navlink a {
+            text-decoration: none;
+            color: black;
+            padding: 10px;
+            padding-right: 10px;
+        }
+
+        .btn button {
+            margin-right: 40px;
+            border: none;
+            padding-right: 60px;
+            height: 20px;
+            background-color: rgb(210, 154, 113);
+            border-radius: 10px;
+        }
+
+        .nameheading {
+            display: flex;
+            padding-right: 60px;
+
+        }
+
+        #quick {
+            color: orangered;
+        }
+
+        .bite {
+            color: black;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding-left: 30px;
+        }
+
+        .logo i {
+            font-size: 20px;
+        }
+        .logo img{
+            width: 100%;
+            height: 60px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .hero-section{
+           
+            background-repeat: no-repeat;
+            width: 100%;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            
+            margin-top: 10px;
+            color: white;
+        }
+        .hero-section h1{
+            color: rgb(24, 218, 72);
+        }
+        .hero-section h3{
+            color: black;
+            
+        }
+        .h1{
+            color: cyan;
+        }
+         .parent{
+        display: flex;
+        align-items: center;
+           justify-content: center; 
+           margin-top: 50px
+    }
+    .card{
+        border: 3px solid rgb(168, 116, 232);
+        width: 300px;
+        padding: 20px;
+        height: 400px;
+        background-color:white;
+       border-radius: 10px;
+        margin: 16px;
+
+    }
+
+    .card img{
+        width: 100% ;
+        height: 50%;
+        }
+
+    .card h1{
+        padding-left: 80px;
+        color: black
+    }
+    .card button{
+        margin-left: 90px;
+        background-color: rgb(172, 24, 213);
+        border: 0px;
+        border-radius: 20px;
+        margin-bottom: 40px;
+        color: white;
+        height: 30px;
+    }
+    .card p{
+        padding-left: 40px;
+        gap: 0px;
+    }
+    .card h3{
+        padding-left: 100px;
+        color: black
+        
+    }
+    .line{
+         display: flex;
+        align-items: center;
+           justify-content: center; 
+           gap:90px;
+           padding-bottom: -100px;
+    }
+
+    .parent1{
+        display: flex;
+        align-items: center;
+           justify-content: center; 
+           margin-top: 20px
+    }
+    .cards{
+        border: 3px solid rgb(168, 116, 232);
+        width: 300px;
+        padding: 20px;
+        height: 400px;
+        background-color:white;
+       border-radius: 10px;
+        margin: 50px;
+
+    }
+
+    .cards img{
+        width: 100% ;
+        height: 50%;
+        }
+
+    .cards h1{
+        padding-left: 80px;
+        color: black
+    }
+    .cards button{
+        margin-left: 90px;
+        background-color: rgb(172, 24, 213);
+        border: 0px;
+        border-radius: 20px;
+        margin-bottom: 40px;
+        color: white;
+        height: 30px;
+    }
+    .cards p{
+        padding-left: 40px;
+        gap: 0px;
+    }
+    .cards h3{
+        padding-left: 100px;
+        color: black
+        
+    }
+    .lines{
+         display: flex;
+        align-items: center;
+           justify-content: center; 
+           gap:90px;
+           padding-bottom: -100px;
+    }
+
+    </style>
+</head>
+
+<body>
+    <div class="navbar">
+        <div class="logo">
+
+            <img src="image8.png">
+
+            <div class="nameheading">
+                <h1 id="quick">Fresh</h1>
+                <h1 id="bite">Farm</h1>
+            </div>
+
+        </div>
+        <div class="navlink">
+            <a href="navbarnew.html">Home</a>
+            <a href="navbarnewoffers.html">Offers</a>
+            <a href="#">Orders</a>
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+
+
+        </div>
+
+        <div>
+            <label>Search</label>
+            <input type="search">
+        </div>
+        <div class="btn">
+            <button>Order Now</button>
+        </div>
+    </div>
+    <div class="hero-section" >
+        <h1>WEL COME TO FRESHFARM </h1>
+
+        <h3>Fresh Vegetable and fruits</h3>
+    </div>
+    <div id="carouselExample" class="carousel slide">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="image7.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="image copy 4.png" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="image copy 2.png" class="d-block w-100" alt="...">
+    </div>
+
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+         <h1 align="center">Vegetables</h1><hr>
+    <div class="parent">
+    <div class="card">
+        <img src="image.png">
+
+        <h1>Tomato</h1>
+        <p>organically Grown Tomato (Hybrid) (Tamatar)</p>
+        <div class="line">
+        <h4>500g</h4>
+        <h4>Rs.60</h4>
+        </div>
+        <button>ADD TO CARD</button>
+    </div>
+    <div class="card">
+        <img src="image copy.png">
+
+        <h1>Patato</h1>
+        <p>organically Grown Tomato (Hybrid) (Tamatar)</p>
+        <div class="line">
+        <h4>500g</h4>
+        <h4>Rs.60</h4>
+        </div>
+        <button>ADD TO CARD</button>
+    </div>
+
+    <div class="card">
+        <img src="image copy 2.png">
+
+        <h1>Eggplant</h1>
+        <p>organically Grown Tomato (Hybrid) (Tamatar)</p>
+        <div class="line">
+        <h4>500g</h4>
+        <h4>Rs.60</h4>
+        </div>
+        <button>ADD TO CARD</button>
+    </div>
+
+  
+    </div>
+    <h1 align="center">Fruits</h1><hr>
+    <div class="parent1">
+    <div class="cards">
+        <img src="image copy 3.png">
+
+        <h1>Apple</h1>
+        <p>organically Grown Tomato (Hybrid) (Tamatar)</p>
+        <div class="lines">
+        <h4>500g</h4>
+        <h4>Rs.60</h4>
+        </div>
+        <button>ADD TO CARD</button>
+    </div>
+    <div class="cards">
+        <img src="image copy 5.png">
+
+        <h1>pineapple</h1>
+        <p>organically Grown Tomato (Hybrid) (Tamatar)</p>
+        <div class="lines">
+        <h4>500g</h4>
+        <h4>Rs.80</h4>
+        </div>
+        <button>ADD TO CARD</button>
+    </div>
+
+    <div class="cards">
+        <img src="image copy 6.png">
+
+        <h1>Banana</h1>
+        <p>organically Grown Tomato (Hybrid) (Tamatar)</p>
+        <div class="lines">
+        <h4>500g</h4>
+        <h4>Rs.40</h4>
+        </div>
+        <button>ADD TO CARD</button>
+    </div>
+
+  
+    </div>
+    
+</body>
+
+</html>
